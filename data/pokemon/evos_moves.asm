@@ -830,7 +830,7 @@ ArbokEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 9,  POISON_STING
+	db 7,  LEER ; Used to be poison sting at 9, changed for lower level ekans encounter
 	db 15, BITE
 	db 18, ACID
 	db 22, SUBSTITUTE
@@ -1601,7 +1601,7 @@ EkansEvosMoves:
 	db EVOLVE_LEVEL, 22, ARBOK
 	db 0
 ; Learnset
-	db 5,  POISON_STING ; Used to be 9, dropped for lower level encounter
+	db 7,  LEER  ; Used to be poison sting at 9, changed for lower level ekans encounter
 	db 12, BITE
 	db 15, ACID
 	db 22, SUBSTITUTE
