@@ -3,9 +3,327 @@
 ;	repeat { db partymon location, partymon move, move id }
 ;	db 0
 
-SpecialTrainerMoves:
+SpecialTrainerMoves:		
+	db BEAUTY, 2
+	db 2, 2, LEECH_SEED ; replaces poisonpowder as it has sleep powder
+	db 0
+	
+	db BEAUTY, 4
+	db 2, 2, EMBER ; replaces roar
+	db 3, 2, STUN_SPORE ; replaces absorb as it has mega drain
+	db 0
+	
+	db BEAUTY, 7
+	db 3, 1, SUPERSONIC ; replaces leer as the last pokemon with no physical moves
+	db 0
+	
+	db BEAUTY, 10
+	db 1, 2, LEECH_SEED ; replaces doubleslap as it has body slam
+	db 0
+	
+	db BEAUTY, 16
+	db 2, 2, HEADBUTT ; replaces meditate as it has no physical moves to buff
+	db 0
+	
+	db BIKER, 10
+	db 2, 1, THUNDERSHOCK ; replaces sonicboom as it has swift
+	db 0
+	
+	db BLACKBELT, 6
+	db 1, 2, KARATE_CHOP  ; replaces body_slam
+	db 2, 4, SEISMIC_TOSS ; replaces karate_chop as it has submission
+	db 0
+	
+	db BLACKBELT, 7
+	db 1, 4, SEISMIC_TOSS ; replaces karate_chop as it has submission
+	db 0
+	
+	db BLACKBELT, 8
+	db 3, 4, SEISMIC_TOSS ; replaces karate_chop as it has submission
+	db 0
+	
+	db BLACKBELT, 9
+	db 1, 2, KARATE_CHOP ; replaces body_slam
+	db 2, 1, DRILL_PECK ; replaces range
+	db 3, 4, SEISMIC_TOSS ; replaces karate_chop as it has submission
+	db 4, 4, TWINEEDLE ; replaces bind
+	db 0
+	
+	db BUG_CATCHER, 10
+	db 1, 2, CONFUSION ; replaces stun spore as it has sleep powder
+	db 0
+	
+	db BUG_CATCHER, 14
+	db 1, 2, LEECH_LIFE ; replaces stun spore as it has sleep powder
+	db 0
+	
+	db BURGLAR, 7
+	db 2, 2, SMOG ; replaces fire punch as it has flamethrower
+	db 0
+	
+	db BURGLAR, 9
+	db 1, 4, SEISMIC_TOSS ; replaces karate_chop as it has submission
+	db 0
+	
+	db CHANNELER, 6
+	db 1, 2, EMBER ; replaces roar
+	db 0
+	
+	db CHANNELER, 9
+	db 2, 2, EMBER ; replaces roar
+	db 0
+	
+	db CHANNELER, 16
+	db 2, 2, EMBER ; replaces roar
+	db 0
+	
+	db CHANNELER, 18
+	db 1, 2, EMBER ; replaces roar
+	db 0
+	
+	db CHANNELER, 23
+	db 1, 2, HEADBUTT ; replaces meditate as it has no physical moves
+	db 0
+	
+	db CHANNELER, 24
+	db 1, 1, HEADBUTT ; replaces poison gas as it has hypnosis
+	db 0
+	
+	db COOLTRAINER_F, 1
+	db 2, 2, STUN_SPORE ; replaces absorb as it has mega drain
+	db 3, 2, LEECH_SEED ; replaces poisonpowder as it has sleep powder
+	db 0
+	
+	db COOLTRAINER_F, 5
+	db 3, 3, SLEEP_POWDER ; replaces growth as it has razor leaf
+	db 4, 2, HEADBUTT ; replaces meditate as it has no physical moves
+	db 0
+	
+	db GAMBLER, 4
+	db 2, 3, EMBER ; replaces roar
+	db 0
+	
+	db GAMBLER, 5
+	db 1, 2, DOUBLESLAP ; replaces bubble as it has bubblebeam
+	db 2, 2, DOUBLESLAP ; replaces bubble as it has bubblebeam
+	db 0
+	
+	db GAMBLER, 7
+	db 1, 2, BITE ; replaces roar
+	db 2, 2, EMBER ; replaces roar
+	db 0
+	
+	db FISHER, 3
+	db 2, 2, DOUBLESLAP ; replaces bubble as it has bubblebeam
+	db 0
+	
+	db FISHER, 4
+	db 2, 1, SUPERSONIC ; replaces Water gun as it has waterfall
+	db 2, 2, PECK ; replaces horn attack as it has fury attack
+	db 0
+	
+	db FISHER, 5
+	db 1, 1, SUPERSONIC ; replaces Water gun as it has waterfall
+	db 1, 2, PECK ; replaces horn attack as it has fury attack
+	db 0
+	
+	db FISHER, 6
+	db 1, 2, DOUBLESLAP ; replaces bubble as it has bubblebeam
+	db 3, 1, SUPERSONIC ; replaces Water gun as it has waterfall
+	db 3, 4, PECK ; replaces fury attack as it has horn attack
+	db 0
+	
+	db FISHER, 8
+	db 1, 1, SUPERSONIC ; replaces leer as it has no physical attacks
+	db 0
+	
+	db JR_TRAINER_F, 3
+	db 2, 4, PECK ; replaces focus energy as it has leer and pokemon after it
+	db 0
+	
+	db JR_TRAINER_F, 8
+	db 2, 2, SAND_ATTACK ; replaces fury attack as it has slash
+	db 0
+	
+	db JR_TRAINER_F, 8
+	db 1, 1, SING ; replaces pound as it has doubleslap
+	db 0
+	
+	db JR_TRAINER_F, 11
+	db 1, 1, LEECH_SEED ; replaces vine whip as it has razor leaf
+	db 2, 2, LEECH_SEED ; replaces poisonpowder as it has razor leaf
+	db 0
+	
+	db JR_TRAINER_F, 13
+	db 2, 1, PECK ; replaces water gun as it has waterfall
+	db 2, 4, SUPERSONIC ; replaces fury attack as it has horn attack
+	db 0
+	
+	db JR_TRAINER_F, 18
+	db 3, 1, PECK ; replaces fury attack as it has swift
+	db 0
+	
+	db JR_TRAINER_F, 21
+	db 1, 1, STUN_SPORE ; replaces acid as it has sludge
+	db 0
+	
+	db JUGGLER, 1
+	db 1, 1, KINESIS ; replaces confusion as it has psybeam
+	db 0
+	
+	db JUGGLER, 5
+	db 4, 1, LIGHT_SCREEN ; replaces meditate as it has no attacking moves
+	db 0
+	
+	db JUGGLER, 7
+	db 1, 1, HEADBUTT ; replaces poison gas as it has no hypnosis
+	db 0
+	
+	db LASS, 4
+	db 1, 1, LEECH_LIFE ; replaces poisonpowder as it has spore
+	db 2, 1, LEECH_SEED ; replaces stun spore as it has sleep powder
+	db 3, 1, LEECH_LIFE ; replaces poisonpowder as it has spore
+	db 0
+	
+	db LASS, 9
+	db 1, 2, SING ; replaces pound as it has doubleslap
+	db 0
+	
+	db LASS, 12
+	db 1, 1, SING ; replaces pound as it has doubleslap
+	db 0
+		
+	db LASS, 13
+	db 2, 1, POISON_STING ; replaces bite as it has headbutt
+	db 0
+		
+	db LASS, 14
+	db 3, 1, LICK ; replaces stomp as it has headbutt
+	db 0
+		
+	db LASS, 15
+	db 3, 1, POISON_STING ; replaces bite as it has headbutt
+	db 0
+	
+	db LASS, 17
+	db 1, 2, LEECH_SEED ; replaces absorb as it has mega drain
+	db 0
+	
+	db POKEMANIAC, 1
+	db 1, 2, SMOG ; replaces Fire punch as it has flamethrower
+	db 2, 2, LOVELY_KISS ; replaces ice punch as it has ice beam
+	db 0
+		
+	db POKEMANIAC, 3
+	db 2, 1, LICK ; replaces stomp as it has headbutt
+	db 0
+	
+	db POKEMANIAC, 5
+	db 1, 1, WATER_GUN ; replaces confusion as it has psybeam
+	db 0
+	
+	db POKEMANIAC, 6
+	db 1, 3, SLEEP_POWDER ; replaces growth as it has razor leaf
+	db 0
+	
+	db POKEMANIAC, 7
+	db 2, 1, WATER_GUN ; replaces confusion as it has psybeam
+	db 0
+	
+	db PSYCHIC_TR, 1
+	db 1, 1, KINESIS ; replaces psybeam as it has psychic
+	db 3, 1, HEADBUTT ; replaces poison gas as it has hypnosis
+	db 0
+	
+	db PSYCHIC_TR, 2
+	db 1, 2, REFLECT ; replaces psybeam as it has psychic
+	db 0
+	
+	db PSYCHIC_TR, 3
+	db 1, 2, LEECH_LIFE ; replaces psybeam as it has psychic
+	db 2, 1, LOVELY_KISS ; replaces confusion as it has psychic
+	db 0
+	
+	db ROCKET, 29
+	db 1, 1, HEADBUTT ; replaces poison gas as it has hypnosis
+	db 0
+	
+	db ROCKET, 39
+	db 1, 4, SEISMIC_TOSS ; replaces karate chop as it has submission
+	db 0
+	
+	db ROCKET, 44
+	db 3, 1, LICK ; replaces stomp as it has headbutt
+	db 0
+	
+	db ROCKET, 45
+	db 2, 1, LICK ; replaces headbutt as it has body slam
+	db 0
+	
+	db SAILOR, 8
+	db 1, 2, THUNDERSHOCK ; replaces sonicboom as it has swift
+	db 0
+	
+	db SCIENTIST, 5
+	db 1, 2, QUICK_ATTACK ; replaces screech as it has no physical moves
+	db 0
+	
+	db SCIENTIST, 10
+	db 2, 1, WATER_GUN ; replaces absorb as it has mega drain
+	db 0
+	
+	db SCIENTIST, 11
+	db 2, 1, BUBBLEBEAM ; replaces rock throw as it has rock slide
+	db 0
+	
+	db SUPER_NERD, 3
+	db 4, 2, THUNDERSHOCK ; replaces sonicboom as it has swift
+	db 0
+	
+	db SUPER_NERD, 4
+	db 2, 4, TACKLE ; replaces sharpen as it has no physical move
+	db 0
+	
+	db SUPER_NERD, 8
+	db 1, 2, THUNDERSHOCK ; replaces sharpen as it has no physical move
+	db 0
+	
+	db SWIMMER, 2
+	db 1, 1, BUBBLEBEAM ; replaces constrict as it has sludge
+	db 0
+	
+	db SWIMMER, 12
+	db 2, 1, BUBBLEBEAM ; replaces constrict as it has sludge
+	db 0
+	
+	db SWIMMER, 14
+	db 1, 1, BUBBLEBEAM ; replaces constrict as it has sludge
+	db 0
+	
+	db YOUNGSTER, 2
+	db 1, 2, PECK ; replaces leer as it has focus energy
+	db 0
+	
+	db YOUNGSTER, 5
+	db 2, 2, PECK ; replaces leer as it has focus energy
+	db 0
+	
+	db YOUNGSTER, 10
+	db 2, 1, LEECH_LIFE ; replaces supersonic as it has confuse ray
+	db 0
+	
+	db YOUNGSTER, 13
+	db 1, 4, PECK ; replaces focus energy as it has leer and pokemon after
+	db 4, 2, PECK ; replaces leere as it has focus energy and no pokemon after
+	db 0
+	
 	db YOUNGSTER, 14
 	db 1, 4, FISSURE
+	db 0
+	
+	db JANINE, 1
+	db 1, 3, LEECH_LIFE
+	db 2, 2, LEECH_LIFE
 	db 0
 
 	db BROCK, 1
@@ -286,10 +604,7 @@ SpecialTrainerMoves:
 	db SABRINA, 2 ; db $FF, 53, ABRA,  51, HYPNO, 52, MR_MIME, 53, KADABRA,  53, ALAKAZAM, 0
 	db 1, 1, PSYCHIC_M
 	db 2, 2, PSYWAVE
-	db 3, 1, LIGHT_SCREEN
-	db 3, 2, MIMIC
-	db 4, 3, PSYCHIC_M
-	db 4, 4, PSYWAVE 
+	db 3, 1, MIMIC
 	db 4, 1, REFLECT
 	db 4, 2, PSYWAVE
 	db 4, 3, PSYCHIC_M
@@ -372,7 +687,6 @@ SpecialTrainerMoves:
 	db 1, 1, EARTHQUAKE
 	db 1, 2, BLIZZARD
 	db 2, 1, SURF
-	db 2, 3, EXPLOSION
 	db 3, 1, SURF
 	db 3, 2, REST
 	db 4, 2, BUBBLEBEAM
@@ -420,6 +734,29 @@ SpecialTrainerMoves:
 	db 5, 3, THUNDER
 	db 0
 
+	db RIVAL1, 3 ; Cerulean city - 18, SPEAROW, 15, RATTATA, 15, BELLSRPOUT, 19, EEVEE
+	db 1, 2, PECK ; replaces fury attack as has swift
+	db 0
+
+	db RIVAL2, 2 ; Pokemon Tower 2F - 34, FEAROW, 32, SHELLDER, 32, GROWLITHE, 33, KADABRA, 35, JOLTEON
+	db 1, 3, SWIFT
+	db 3, 1, LICK
+	db 4, 1, KINESIS
+	db 0
+
+	db RIVAL2, 3 ; Pokemon Tower 2F - 34, FEAROW, 32, MAGNEMITE, 32, KADABRA, 33, SHELLDER, 35, FLAREON
+	db 1, 3, SWIFT
+	db 2, 1, THUNDERSHOCK
+	db 3, 1, KINESIS
+	db 0
+
+	db RIVAL2, 4 ; Pokemon Tower 2F - 34, FEAROW, 32, VULPIX, 32, KADABRA, 33, SCYTHER, 35, VAPOREON
+	db 1, 3, SWIFT
+	db 2, 1, QUICK_ATTACK
+	db 3, 1, KINESIS
+	db 5, 1, SAND_ATTACK
+	db 0
+
 	db RIVAL2, 5 ; Silph Co - 43, PARASECT, 44, GYARADOS, 43, RHYDON, 44, ALAKAZAM, 46, JOLTEON
 	db 1, 4, LEECH_LIFE
 	db 2, 1, SURF
@@ -441,6 +778,7 @@ SpecialTrainerMoves:
 	db 2, 1, SELFDESTRUCT
 	db 2, 2, TOXIC
 	db 2, 3, SURF
+	db 2, 4, ICE_BEAM
 	db 3, 1, FLY
 	db 3, 3, SUBSTITUTE
 	db 4, 1, TRI_ATTACK
@@ -542,8 +880,7 @@ SpecialTrainerMoves:
 	db 3, 1, THUNDER_WAVE
 	db 4, 1, ROCK_SLIDE
 	db 4, 2, CUT
-	db 5, 2, EXPLOSION
-	db 5, 3, DOUBLE_TEAM  
+	db 5, 2, DOUBLE_TEAM  
 	db 6, 1, REFLECT
 	db 6, 2, BODY_SLAM
 	db 6, 3, DIG
@@ -577,7 +914,7 @@ SpecialTrainerMoves:
 	db 3, 4, SLEEP_POWDER
     db 4, 1, REFLECT
     db 4, 2, EARTHQUAKE
-	db 5, 2, REST
+	db 5, 1, REST
     db 5, 2, AMNESIA
     db 5, 3, PSYCHIC_M
     db 6, 1, EARTHQUAKE
@@ -634,8 +971,7 @@ SpecialTrainerMoves:
 	db 4, 1, SURF
 	db 4, 2, PSYCHIC_M
 	db 4, 4, AMNESIA
-	db 5, 2, EXPLOSION
-	db 5, 3, REFLECT
+	db 5, 2, REFLECT
 	db 6, 1, HYPER_BEAM
 	db 6, 2, DIG
 	db 6, 4, REFLECT
@@ -703,8 +1039,8 @@ SpecialTrainerMoves:
     db 2, 1, THUNDER_WAVE
     db 2, 3, THUNDER
     db 2, 4, SURF
+    db 3, 2, ICE_BEAM
     db 3, 3, TOXIC
-    db 3, 4, EXPLOSION
     db 4, 1, BLIZZARD
     db 4, 3, HORN_DRILL
     db 5, 1, LEECH_SEED
@@ -726,7 +1062,7 @@ SpecialTrainerMoves:
     db 4, 2, DOUBLE_TEAM
     db 4, 4, METRONOME
     db 5, 3, BODY_SLAM
-    db 5, 4,SURF
+    db 5, 4, SURF
     db 6, 1, EARTHQUAKE
     db 6, 2, HYPER_BEAM
     db 6, 3, ROCK_SLIDE
