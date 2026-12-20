@@ -704,7 +704,7 @@ CheckStatusImmunity:
 ; PureRGBnote: CHANGED: AKA the "Boost stats on the first turn" subroutine
 ; slightly encourage moves with specific effects on the first turn. (PureRGBnote: FIXED: used to be the second turn, made it first turn)
 ; JOONAS this means trainers with just this routine and the basic one will ALWAYS buff/debuff on the first turn
-; aside from that, this is also bad logically. You want to buff at full hp or when the opponent is sleeping
+; aside from that, this is also bad logically. You want to buff at full hp or when the opponent is sleeping <-- THIS IS NOT IMPLEMENTED YET
 ; so we should discourage these when enemy is at low HP
 ; if we want to encourage first turn moves, it should be with random chance of some percentage
 AIMoveChoiceModification2:
@@ -1489,12 +1489,28 @@ AIMoveChoiceModification6: ; wrap AI
 	cp TRAPPING_EFFECT ; check for trapping moves
 	jr nz, .nextMove6
 	call CompareSpeed ; check for speed
-	jr c, .nextMove6 ; if AI mon slower, don't boost trapping 
+	jr c, .nextMove6 ; if AI mon slower, don't boost trapping
+	ld a, [wAIMoveSpamAvoider] ; this is the switch non-prediction routine, we check sleep status here
+	cp 2 ; set to two if switched
+	jr z, .switchedAsleep2 ; go read preswitch status
+	ld a, [wBattleMonStatus] ; read current mon status because no switch
+.checkAS2
+	and SLP_MASK ; check sleep
+	jr z, .wrap ; if the player mon is not asleep we want to wrap
+	jr .nextMove6 ; if asleep, ignore	
+.wrap	
 	ld a, [hl]
-	sub $6 ; heavily encourage move, this should be high enough to never fall behind other routines
-	; but not high enough to ever bring back discarded moves from routine 1, while not rolling over 10
-	ld [hl], a ; -6
+	sub $7 ; heavily encourage move, this should be high enough to never fall behind other routines
+	; but not high enough to ever bring back discarded moves from routine 1, while not rolling over 10,
+	ld [hl], a ; -7, increased to minus 7 to break sleep powder ties
 	jr .nextMove6
+	
+.switchedAsleep2
+	ld a, [wAITargetMonStatus] ; preswitch status
+	jr .checkAS2	
+
+
+
 	
 		
 	
