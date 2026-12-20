@@ -19,7 +19,7 @@ TrySurf:
 	jr nz, .no
 	ld a, [wObtainedBadges]
 	bit 4, a ; SOUL BADGE
-	jr z, .no
+	jr z, .no2
 	farcall IsSurfingAllowed
 	ld hl, wd728
 	bit 1, [hl]
