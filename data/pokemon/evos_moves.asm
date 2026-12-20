@@ -238,6 +238,7 @@ NidoranMEvosMoves:
 	db 6, POISON_STING
 	db 8, HORN_ATTACK
 	db 12, DOUBLE_KICK
+	db 21, BITE
 	db 23, FOCUS_ENERGY
 	db 30, FURY_ATTACK
 	db 38, HORN_DRILL
@@ -298,7 +299,6 @@ NidokingEvosMoves:
 	db 25, THRASH
 	db 27, FOCUS_ENERGY
 	db 32, SLUDGE
-	db 36, FURY_ATTACK
 	db 40, EARTHQUAKE
 	db 46, HORN_DRILL
 	db 0
@@ -415,9 +415,9 @@ NidoranFEvosMoves:
  	db 6, POISON_STING
 	db 8, BITE
 	db 12, DOUBLE_KICK
+	db 21, HEADBUTT
 	db 23, TAIL_WHIP
-	db 30, HEADBUTT
-	db 38, FURY_SWIPES
+	db 30, FURY_SWIPES
 	db 0
 
 NidoqueenEvosMoves:
@@ -445,7 +445,7 @@ CuboneEvosMoves:
 	db 25, FOCUS_ENERGY
 	db 31, BONEMERANG
 	db 38, THRASH
-	db 46, RAGE
+	db 46, EARTHQUAKE
 	db 0
 
 RhyhornEvosMoves:
@@ -508,7 +508,7 @@ GyaradosEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 20, BITE
+	db 2, BITE
 	db 22, GUST
 	db 25, WATERFALL
 	db 28, DRAGON_RAGE
@@ -530,7 +530,7 @@ ShellderEvosMoves:
 	db 20, AURORA_BEAM
 	db 25, BUBBLEBEAM
 	db 35, ICE_BEAM
-	db 43, CLAMP
+	db 40, CLAMP
 	db 50, BLIZZARD
 	db 55, EXPLOSION
 	db 0
@@ -734,7 +734,8 @@ KadabraEvosMoves:
 	db EVOLVE_LEVEL, 42, ALAKAZAM
 	db 0
 ; Learnset
-	db 16, CONFUSION
+    db 2, KINESIS
+	db 2, CONFUSION
 	db 20, DISABLE
 	db 27, PSYBEAM
 	db 31, RECOVER
@@ -1211,9 +1212,8 @@ KrabbyEvosMoves:
 	db EVOLVE_LEVEL, 28, KINGLER
 	db 0
 ; Learnset
-        db 7, TACKLE
-        db 11, LEER
-        db 16, SHARPEN
+    db 10, LEER
+    db 16, SHARPEN
 	db 20, VICEGRIP
 	db 25, BUBBLEBEAM
 	db 29, CUT
@@ -1382,6 +1382,7 @@ HorseaEvosMoves:
 	db 30, AURORA_BEAM
 	db 33, WATERFALL
 	db 37, AGILITY
+	db 41, SLAM
 	db 45, HYDRO_PUMP
 	db 0
 
@@ -1423,8 +1424,8 @@ SandshrewEvosMoves:
 	db 10, SAND_ATTACK
 	db 14, DIG
 	db 18, SWIFT
-	db 22, SLASH
-	db 33, EARTHQUAKE
+	db 23, SLASH
+	db 30, EARTHQUAKE
 	db 0
 
 SandslashEvosMoves:
@@ -1453,6 +1454,7 @@ OmanyteEvosMoves:
 	db 27, SPIKE_CANNON
 	db 30, LEER
 	db 37, ROCK_SLIDE
+	db 42, CLAMP
 	db 46, HYDRO_PUMP
 	db 0
 
@@ -1576,9 +1578,9 @@ MachopEvosMoves:
 	db 7, FOCUS_ENERGY
 	db 19, SEISMIC_TOSS
 	db 28, SUBMISSION
-	db 33, TAKE_DOWN
+	db 33, BODY_SLAM
 	db 37, COUNTER
-	db 45, KARATE_CHOP
+	db 41, KARATE_CHOP
 	db 0
 
 ZubatEvosMoves:
@@ -1587,7 +1589,7 @@ ZubatEvosMoves:
 	db 0
 ; Learnset
 	db 5, SUPERSONIC
-	db 7, GUST
+	db 7, LEECH_LIFE
 	db 12, BITE
 	db 19, CONFUSE_RAY
 	db 23, WING_ATTACK
@@ -1608,7 +1610,7 @@ EkansEvosMoves:
 	db 25, GLARE
 	db 30, SCREECH
 	db 35, SLUDGE
-	db 47, WRAP
+	db 38, WRAP ; normalised with arbok
 	db 0
 
 ParasEvosMoves:
@@ -1671,14 +1673,14 @@ KakunaEvosMoves:
 	db EVOLVE_LEVEL, 10, BEEDRILL
 	db 0
 ; Learnset
-	db 7, HARDEN
+	db 2, HARDEN
 	db 0
 
 BeedrillEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 10, PIN_MISSILE
+	db 2, PIN_MISSILE
 	db 12, RAGE
 	db 15, FOCUS_ENERGY
 	db 18, FURY_ATTACK
@@ -1762,6 +1764,7 @@ DewgongEvosMoves:
 	db 32, TAKE_DOWN
 	db 40, ICE_BEAM
 	db 50, BLIZZARD
+	db 0
 
 MissingNo79EvosMoves:
 ; Evolutions
@@ -1785,17 +1788,16 @@ CaterpieEvosMoves:
 MetapodEvosMoves:
 ; Evolutions
 	db EVOLVE_LEVEL, 10, BUTTERFREE
-	db 7, HARDEN
 	db 0
 ; Learnset
-	db 7, HARDEN
+	db 2, HARDEN
 	db 0
 
 ButterfreeEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 10, CONFUSION
+	db 2, CONFUSION
 	db 12, LEECH_LIFE
 	db 13, POISONPOWDER
 	db 14, STUN_SPORE
@@ -1815,7 +1817,7 @@ MachampEvosMoves:
 	db 7, FOCUS_ENERGY
 	db 19, SEISMIC_TOSS
 	db 28, SUBMISSION
-	db 33, TAKE_DOWN
+	db 33, BODY_SLAM
 	db 37, COUNTER
 	db 45, KARATE_CHOP
 	db 0
@@ -1860,7 +1862,7 @@ GolbatEvosMoves:
 	db 0
 ; Learnset
 	db 5, SUPERSONIC
-	db 7, GUST
+	db 7, LEECH_LIFE
 	db 12, BITE
 	db 19, CONFUSE_RAY
 	db 22, WING_ATTACK
@@ -1937,6 +1939,8 @@ KinglerEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
+    db 10, LEER
+    db 16, SHARPEN
 	db 20, VICEGRIP
 	db 25, BUBBLEBEAM
 	db 28, CUT
@@ -1955,10 +1959,11 @@ CloysterEvosMoves:
 	db 17, LEER
 	db 20, AURORA_BEAM
 	db 25, BUBBLEBEAM
-	db 35, CLAMP
-	db 40, ICE_BEAM
+	db 35, ICE_BEAM
+	db 40, CLAMP
 	db 46, SPIKE_CANNON
 	db 50, BLIZZARD
+	db 55, EXPLOSION
 	db 0
 
 MissingNo8CEvosMoves:
@@ -2288,7 +2293,6 @@ NidorinoEvosMoves:
 	db 27, FOCUS_ENERGY
 	db 32, SLUDGE
 	db 36, FURY_ATTACK
-	db 40, EARTHQUAKE
 	db 46, HORN_DRILL
 	db 0
 
@@ -2396,7 +2400,7 @@ CharmanderEvosMoves:
 	db 33, SLASH
 	db 38, FLAMETHROWER
 	db 46, FIRE_SPIN
-	db 50, SLAM
+	db 48, SLAM
 	db 0
 
 SquirtleEvosMoves:
@@ -2560,6 +2564,7 @@ WeepinbellEvosMoves:
 	db EVOLVE_ITEM, LEAF_STONE, 1, VICTREEBEL
 	db 0
 ; Learnset
+	db 13, VINE_WHIP ; added here for the lower level encounter
 	db 21, STUN_SPORE
 	db 25, ACID
 	db 27, HEADBUTT
