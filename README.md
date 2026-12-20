@@ -2,6 +2,12 @@
 
 Pokemon Yellow Legacy is fantastic but it could be better. I reworked the AI to not be an idiot, changed the Pokemon availability to follow their environmental typing while trying to make ecological sense, switched dragon to be physical and balanced the lategame a bit.
 
+Evolution change:
+- Pokemon now have a rising chance for evolution starting from half their traditional level. The traditional level hits combined 50% chance to evolve at that point. It will keep rising until 255/256 chance to evolve, hitting 99% combined chance to evolve at half above their traditional level.
+- So now you can be like Falkner and have your Pidgeotto at 9!(although very unlikely) or Bugsy and have your metapod at 14!(almost impossible.)
+- They will learn their signature moves as you level up and the learnsets have been normalised to prevent any missed moves as you do evolve.
+(There is a bug that causes moves to be offered twice if you would also learn the move at the same level anyway and you refuse. It's just an annoyance so maybe I'll fix or I won't. --I wager not--)
+  
 Pokemon availability changes:
 - Encounter tables changed to follow pokemon environment typing
 - Surfing tables changed to follow watertypes
@@ -11,7 +17,8 @@ Pokemon availability changes:
 - Celadon Mansion now has Porygon instead of Eevee
 - Game corner now sells Magmar(1500), Electabuzz(2000), Mr Mime(2500), Dratini(5000),  Eevee(9999), Porygon(3000)
 - Eevee as starter(but cries and animations not changed, zuperZach has done cries/animations but I did not find permissions in his fork to use them here)
-- Starter can evolve if you meet the criteria(removes the on map pokemon)
+- Starter can evolve if you meet the criteria(removes the on map pokemon, --probably will never update this--)
+- To do: change encounter tables to represent evolution chances
 
 Move changes:
 - Dragon type moves are now treated as physical attacks
@@ -20,13 +27,20 @@ Move changes:
 Learnset changes:
 - Bellsprout starts with constrict and growth instead of vine whip/growth
 - Bellsprout learns poisonpowder at 7, vine whip at 13
-- Ekans learns poison sting at start and leer at 7
-- Krabby starts with bubble instead of bubble/leer
-- Krabby learns tackle at 7, leer at 11, sharpen at 16
+- Ekans learns poison sting at start and leer at 7 and wrap at 38(from 47)
+- Krabby starts with tackle/bubble instead of bubble/leer
+- Krabby learns leer at 10, sharpen at 16
 - Growlithe starts with bite and growl instead of bite/roar
 - Growlithe learns lick at 7, roar at 12, agility at 42
 - Arcanine now has the same learnset as Growlithe
 - Psyduck/Golduck now learn fury swipes at 33(level up)
+- Nidorans movesets normalised, 21 bite/headbutt, 30 fury attack/swipes and no earthquake before royals
+- Cubone learns earthquake not rage at 46
+- Kadabra learns kinesis normally
+- Horsea also gets slam at 41
+- Omanyte also gets clamp at 42
+- Machop/-champ get bodyslam like Machoke, not takedown
+- Cloyster now follows shellder moves so icebeam before clamp
 
 Balance changes:
 - Shift setting no longer declares what pokemon the enemy is going to use
@@ -34,6 +48,7 @@ Balance changes:
 - Stat EXP effect halved
 - Completely reworked AI routine that does not cheat.
 - Gyms levelup as you gain badges
+- Fixed some pointless enemy movesets, so no more Hypnos with meditate but no physical move
 
 Miscellaneous fixes:
 - Pokedex pokemon area overflow fix so it no longer inverts colours
