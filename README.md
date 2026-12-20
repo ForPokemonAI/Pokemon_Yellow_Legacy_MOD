@@ -20,7 +20,7 @@ Move changes:
 Learnset changes:
 - Bellsprout starts with constrict and growth instead of vine whip/growth
 - Bellsprout learns poisonpowder at 7, vine whip at 13
-- Ekans learns poison sting at 5
+- Ekans learns poison sting at start and leer at 7
 - Krabby starts with bubble instead of bubble/leer
 - Krabby learns tackle at 7, leer at 11, sharpen at 16
 - Growlithe starts with bite and growl instead of bite/roar
